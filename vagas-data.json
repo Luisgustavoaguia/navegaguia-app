@@ -1,44 +1,19 @@
 {
-  "updated_at": "2026-11-27T08:00:23.605403",
+  "updated_at": "2026-12-01T08:00:17.135804",
   "stats": {
-    "total_vagas": 3,
-    "vagas_hoje": 3
+    "total_vagas": 1,
+    "vagas_hoje": 1
   },
   "vagas": [
     {
-      "id": "44bf5491abb4",
-      "titulo": "Transpetro paga R$ 6.624,90 a cozinheiro e taifeiro embarcado nos navios, mais que os R$ 6.539,54 do técnico de nível mé",
+      "id": "74bc86c54dab",
+      "titulo": "Marinha Mercante abre 114 vagas para aquaviários! Ofertas para todos os níveis! - Blog Gran Cursos Online",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sUEpIU1NSa0kzbWk3VU1jUFQ2bkp3emMwWUpNa2hwVVFrNXgzbVotSE5xeUJwZ01Gdms2OWp2SWRXVUI3UjBQclBPeVBoWmhMUkJ0d0tfTG95cWFQSkVKYi1GX0wyUWNLSExqazV2THJqTXZFbFA2UlJHdjM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzYtMTNKaGpnM052VXU5Y3NDNFdacHp3eUgycG1Jd2RBdzJ1anVlS0hCMzN6WTBQZFhSSV9IUldpVnJSeFF3ZlpsUUJEQU1sLVFiVXBWZDVyUDR3NDZXT0tKRnZFNkVJZlJXVlUwcTkwZGd5a0FqNHVzM2tHVGxEbVNpQm1yN011aFFlSGZTS0hHbE8tTHRzUDRKU290ZHBxODRYT3pQbndobUl5SXQwUGdRbGdaZw?oc=5",
       "keywords": [
-        "taifeiro",
-        "embarcado"
-      ]
-    },
-    {
-      "id": "04137c693365",
-      "titulo": "Camorim anuncia 10 vagas em Niterói, com escala 14×14 para moço de convés, moço de máquinas e condutor; empresa divulga ",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQWhicGhvRGw5cGVNMG9FZTdIZEI2RHV1ZXljVkRicXBIVWMyX0tCcnpqVlI5bzFOYm96cU5FekxtQzViU0ZlN2xKX1lSY0tuYWlGX1VZZUFjWTNVVUlnVHpoVTdHT0w5ZHROcGNGcGN1MkFpcXI1Z0pFNEZhNXpHTHFDRW1hcDdEX2l3cTJvX1lscTdBbnlIMjkydHYwT2dwaEhRaVZERVFad202cDlSdFVLXzVDVVdJb0w1X185X0NJLXdldXR3MllVUlA3QmJkdHlQTm9VcjdZMGEwYVhiYlZiMmtZSzBFNVZkR0tMVUlHd3paMm1YcUIzQmFNZU5FSnpLQXJCVHRNZ0R0bzZEckV4d2RNZG8yS2Itcld5UklVcndvVWxr?oc=5",
-      "keywords": [
-        "moço de convés",
-        "moço de máquinas"
-      ]
-    },
-    {
-      "id": "3f35ed902eac",
-      "titulo": "Atlas divulga vagas offshore de nível médio no Brasil para técnicos, eletricistas, operadores e oficiais com opções de e",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMU95ZFZ5QUNlQ2RkSGl3aGJRaXl6enZCc3dXVndpS012aTAtOWZVZVVKQjVvTW8weExlLTVrdXVKdm9tOFNJWkt4eTQ4Y180SVY2WU9ISWdTUGJKQW4zUEZveHJ6LWRkeGt1S0hGRWlVeUtKdXVwM0g1SS1GcmtxT3cwT21QYzBzanpQemplMTIxRTllMUxjSjhqZFBTeVA1bC1nU0dILS1DekY5a3hLRkM5Z21LY0QySWJUU0tHNlFic3JFLXNOajFsNjlJRXNOcDRHbWFORi03elpEMGZ6TlcxbU9rMTJVVXVGTHU4N1FQVm9QMWJnN2xVNE1qZw?oc=5",
-      "keywords": [
-        "eletricista",
-        "offshore"
+        "aquaviário"
       ]
     }
   ]
