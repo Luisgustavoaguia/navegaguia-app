@@ -1,19 +1,107 @@
 {
-  "updated_at": "2026-12-01T08:00:17.135804",
+  "updated_at": "2026-12-02T08:00:18.977476",
   "stats": {
-    "total_vagas": 1,
-    "vagas_hoje": 1
+    "total_vagas": 9,
+    "vagas_hoje": 9
   },
   "vagas": [
     {
-      "id": "74bc86c54dab",
-      "titulo": "Marinha Mercante abre 114 vagas para aquaviários! Ofertas para todos os níveis! - Blog Gran Cursos Online",
+      "id": "96d181d9a072",
+      "titulo": "Para estudar e trabalhar na Marinha Mercante - Correio Braziliense",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzYtMTNKaGpnM052VXU5Y3NDNFdacHp3eUgycG1Jd2RBdzJ1anVlS0hCMzN6WTBQZFhSSV9IUldpVnJSeFF3ZlpsUUJEQU1sLVFiVXBWZDVyUDR3NDZXT0tKRnZFNkVJZlJXVlUwcTkwZGd5a0FqNHVzM2tHVGxEbVNpQm1yN011aFFlSGZTS0hHbE8tTHRzUDRKU290ZHBxODRYT3pQbndobUl5SXQwUGdRbGdaZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRDRHXzNwUlFjRGRfNEdRc1ZBNU94WkgtR3FJMFVXVWE1YTNsTWQyZXM1OC15ZmdrQ21iOWtkTHdXZHFLcVJRN21mNTJYNUxkTTA3SnNWbnhMNms4OGxyUTFMTURiMnlPZktCWkpwT3BrMkxQc3F2YUV2ZGVvdk5mZVFkWVNNemFiaGpIYVFEdXZWUWdIeWxYWmNndUhoTWlSQVN4NjdFZTJOZ2t3RTN2LVNVWC1ZRjNNMHNTdDdGVkhGUnU2Nl8wYnNXd0dMZ0tfdE1ZLXZfVGRRWnZkWDhsWC1GRmRwaUZIeU52UGdlX1c1VGVrMEcwMzc3aWgtNmp3aDBBVndiY0x0SXlTTWJ3?oc=5",
       "keywords": [
-        "aquaviário"
+        "embarcado"
+      ]
+    },
+    {
+      "id": "bbb5be897113",
+      "titulo": "Quer trabalhar embarcado? Marinha Mercante abre 100 vagas de ensino médio para o concurso EFOMM, no Rio de Janeiro e Par",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb2dpbDN1TjJqWGJxWi1fVWVlOTVkbUF0N1A1LVZ6SjlEUGVaNmZYUURPRUFrT25JTFZKQktPRlFqU1ZhZWhqamY2LWVPQ0NqeDEwRTN5bTlMT0ZpWTVQQ2RpY1FqcDdVaUF0cXpXRXVJekpEOFpfa0NOWWJOQjdGdUpVNDNFcWY4a1BwMUdzUWxGdG5qN3QtSGJNc3BjM3ZPcGllM3JwcXUzOXlVVTh2MWxLS2ZNdldTYTQzX0hLSnFhekZBUFcyWUwxRjZtcFN0em91TWxUTE5iRzUzUmNISmZlSjNYcEJL?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "3f135562e9f6",
+      "titulo": "Concurso Marinha Mercante 2022: EFOMM abre 263 vagas para Oficiais - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWVFNUIyTUhyX3pFaHBONlpMLVVqWlNaVVJScm42NWFZRDBTcUI2eTUxLTFISmhrMXlrMWlJejc5LWF2LWFiYk5ZRXZNV2tQUWJ4LThRdnFSSEtDdkpUQnVKRG9td3g2RDBfcnBYb2pwbEZsUXU5bEJjazJJRDdqYTVZVkI4VzVjRm4wTVEwMFRMTnN5dmlnaA?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "08d28811d597",
+      "titulo": "Concurso EFOMM 2024: Marinha Mercante abre 293 vagas para Oficiais - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeHRENDVHTHFaSC1sYTZORkVDeXdrOGE4bU1MNTNiMnotNWFPSGF4NEJvSnNXXzZaNXV0OVhkYWlrNHNETmJ0S3pKTDBhc1ZDa3ViUFljaVUxZ2RoN2NwWFF0ZDIyYTRPR3Bsa1poenNnTUE3dGJMZDMzd01pdGhyeVJYQXJpaVZSN0xwOWhuYmNob3JrNnRqQWRsSHVKOUpTTEl3WDA1SEthUzExOHdBU2lkWUFfcURL?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "86737c08b449",
+      "titulo": "Candidatos disputam vagas em curso da Marinha Mercante no RJ - Defesa em Foco",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2dSSEtoSXNUODZWenZlUElNaVlka0dRalQzWHM2cDVkcmNvX19KYmRBYjZWZ1VqVG5TZm4zSmtaS3Z4UW5QclpyU2FyRk1SVFBHUVh4R0k5Y3lib1A5UmRjOEhQRVlrUGlEOGwxV3dBSEs5d2tyRURzZWRhaXNOV1Q1U2pNOVRGbktkSzdwbWlPdjBZUzRTSA?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "d5e9aa6fdb14",
+      "titulo": "Concurso Marinha Mercante 2026: Sai edital com 368 vagas para nível médio - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9pclBhZG1oRG9nUzdieUVhUUZhZi1JNHZtM2VZMkM1RTQ3UFFULVplbUNiVjlJU0FvSk9IUTI5cXRVdDRpbTFZSzFGQnRDUjBQZEp3VXVKYUVZVENyemN4ODdiOGlsa0hIbVhIa01zUjh6eTFMSkhmOTR5V1ctTEFqOTJGMmVTNERMRF9VRzEtR1V5N2VJanFNX19kWktMWV8wbVczX2Qzd3luS3JVYmhn?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "b1e3bb3c49b0",
+      "titulo": "Marinha Mercante 2026: veja o gabarito da 1ª etapa - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3V5eDVjVXZTWFFyREVhQy1sc0pTT3pPZUJzeTF4VVp2YXpfbjg0anJhQkNNbTlpc19xeHZxNEt1Qkk1UGhoNm02azhISGNvUEg0OTE4WFBPMEpmZWIzcjdXRHpuaGlyYTQtOHVXXy1WUDUyYjllZngwWHdHblJlX1JmMTlMNkVpMEgtLXdFZFQ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "77885b1684c5",
+      "titulo": "Comandante da Marinha Mercante: salário (nov/2026) - Portal Salário",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYWVOUmVoU1hvT1R0dkRjLUI0NzF5WmVITGMzQ0VPajR2QWsxdXV3dW1leUtudTJyYzVrR0tfNlhKUEE2LVFNblJVeHRJZmIyQmxoMk9NZDdKSXltUEdwTE4xRWY3VWVXUW1OdkZKcFhZMDRObThyOU05R1FyM1dUazQ4cTdnUQ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "5fd751ad4e59",
+      "titulo": "Ensino médio e experiência em navios: TechnipFMC procura marinheiro de convés para trabalhar embarcado - CPG Click Petró",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWUZsNXV2c3FIUlp3bFVLQWFBcDhPLWp3LXdKbk1ZWFVhcnl3SGhnTzNFZWljV05yZWtreG1ia1hTYzVPVkprUFdsNWtYRWtRc051OHJEN21FMEE4aTBzNWo5d1VhS3FwbmdFa0JqQlF1SlY4VW9WS0hDWWdFa21MSlA3SXpJTnFwT1MxRVFpWUZFYVlpVDh3S2R4TDY1bVptLVJGcnZleHQ5NGlNMERmRTdhNVdQOGd5RHdodkkyOTdRZ3ZxdU9GVWpzTDdRamZoQWtBdzF2aw?oc=5",
+      "keywords": [
+        "embarcado"
       ]
     }
   ]
