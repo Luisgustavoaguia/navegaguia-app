@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-03T08:00:18.498601",
+  "updated_at": "2026-12-06T08:00:10.778944",
   "stats": {
-    "total_vagas": 1,
-    "vagas_hoje": 1
+    "total_vagas": 0,
+    "vagas_hoje": 0
   },
-  "vagas": [
-    {
-      "id": "a405bb74b136",
-      "titulo": "Capitania Fluvial de Porto Alegre oferece 50 vagas em cursos gratuitos de Marinha Mercante - GZH",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNGFxbXRhNWV3VG5ZWlA1aThnWjJpLVJFSWFtNTdMTUlxNnVxSTBNUW9hX3o5MTZXRFY2TnVld0dLc2tiWU1WYzkyTFkzS21sZzM5Ty1LMFAyamJfU1o2NjN4clUzS25oRmtSbm44YTBnbUJzeV8tSmo5QUhrUzRUdDZrNUtCeGU1SWlPLU55UElfWGdDZEtUMmV0NkVnbmxfMzFlQTNwS1Q1OUNlWVlxZGVRdXlRM0tQcEl5OEhvWl9QclNDa3pTS0NTcU1GOEluRmZtRXNYX29mUTZHdjJBLXNoTGEwYnVPVG5UMWs1SFctREZIV0JyaWdUcWxSbUc2QzJQSWotbFo4QQ?oc=5",
-      "keywords": [
-        "embarcado"
-      ]
-    }
-  ]
+  "vagas": []
 }
