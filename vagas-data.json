@@ -1,8 +1,323 @@
 {
-  "updated_at": "2026-12-10T08:17:10.094067",
+  "updated_at": "2026-12-12T08:00:16.388710",
   "stats": {
-    "total_vagas": 0,
-    "vagas_hoje": 0
+    "total_vagas": 28,
+    "vagas_hoje": 28
   },
-  "vagas": []
+  "vagas": [
+    {
+      "id": "180a5f050d72",
+      "titulo": "Da reserva militar ao trabalho embarcado no petróleo e gás: Marinha abre caminho para veteranos de Motores ingressarem n",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNM0xtZGliRnVKRm00N2FRdTB3YUt2Y2E5SlhmejV2allDQXRFb3JBUEhNSHBsZnp6WHNOTFRYRDB4OTk3VFA1QW1BT2xWTmU5LTBwMEV5bzNHaGl3UF9Mc0pwZ0VSc2M5NzI1Qld4andQZXdkUjVhRnFZazZBcVJVY2U2RXdHTVVQemUycHZnR1Ewa2w2bThSZzRvaGx2WU9tMjJ0VTBFcDI5allZcUZ2MjE5YVJnTU5ibDAwbU9mQmluWXR0M3hrbU5aNVFFNmZFaVRYRGpFOUE1TVNzbEs3OTBRaU5BYXp3Vm1jNUExNXc1aUFFcnlqOWhKVUJoaExEeEphb21uQUJBWkllaV92Sl9wVk5JOVZaXzVGREFVVExvdlctMkZodDl5dWxXN0tPckRGcTNLN2dDQVFteG1zZEVpck5VZ0hkM3h0cjdIRWpIRUhRVXpuNVQ4Sjk?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "0fe63edbe16a",
+      "titulo": "Concurso EFOMM: Marinha Mercante abre 263 vagas para Oficiais em 2021 - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQmdYYWZ6WV9ZU09Xc0pGcjhWQ2owenRGUVJrV25XWi1BZ2N4MUNVQkpfUHVwRkN6SXlQdDNJTGJLUnQzU0NSUTN6SW9Nbzh0Yko1WFZsLVUtWHIxaWVqN2Z4MUctcXZZQjBmamdvWkxDejFGNlRKTWxraENRUHhMU3dkTFFQY19PUkVpZFNzVzNWcW9BQndVOQ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "206985472d31",
+      "titulo": "Marinha do Brasil abre processo Seletivo com vagas para a Escolas de Formação de Oficiais da Marinha Mercante - PCI Conc",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUG9PN1I0Z2diV0NKSGdXeGVxR3Iyb2t3SHJDa2RQQWxjbzBLTlBkajlyY1Q5VHRaVDUwbDhucndsMVZXY0RKNEhqLWt4QzV0SHRSLVo2OTBscE40bi1nYndVa1pJcFNQbEhpTDRQNWp1aGFaOHBiLVU5TGlaZXplQ3RHN1RJVVRZaWhlcWRERWc5SGd6R0lNYWRmR3VqMnlXY3B1eXloNVQ5WTA1Q2taUGRwdWF4a0JaX01vb3RodWx2V2hXS0ExMDNrZzlvOEctVERtN0E5WklGY0dWRVZRNGZYSFk?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "a110d43b8a87",
+      "titulo": "Comandante da Marinha Mercante: salário (dez/2026) - Portal Salário",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYWVOUmVoU1hvT1R0dkRjLUI0NzF5WmVITGMzQ0VPajR2QWsxdXV3dW1leUtudTJyYzVrR0tfNlhKUEE2LVFNblJVeHRJZmIyQmxoMk9NZDdKSXltUEdwTE4xRWY3VWVXUW1OdkZKcFhZMDRObThyOU05R1FyM1dUazQ4cTdnUQ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "56026e047491",
+      "titulo": "600 vagas de emprego em Macaé para atividades offshore na Rip Kaefer, hoje 16 de fevereiro - CPG Click Petróleo e Gás",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVI4U1BLdUtYWTYxVl94enN3aXc5T09uWFFEVGtWZ3RaT0xEWnpWOXltWmZ5SzUtbUNWUUp5SXpjeWVmb29pcVlFdUlUVV9fODdrNjlfMjNoLWNRbEVJUGlHS2pfclNTQkdwcmZhVUwtWWprNkYyUVRuQ0JTcXpudWtyUGhYZmJRNXpIUDNIX1FXZnlqa1I3X1BaRWpaS0ZIc2xwSXlndWozU0FZNTU0TE1yUmdDYWNyQ28zbjB6RHY?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "6d1f298744c7",
+      "titulo": "30 vagas de emprego de ensino médio em Macaé para atender contrato offshore intermitente e atuar em plataformas Petrobra",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX19nalI1QXFRdDlwZXRBazlxdDYyekdkWUQ4bGlfVC0zYm5ZN2NuY2VBVDZ2c3AxSzN3QWtGV2k4RkVJTlhlQlk1TmFFeWVSTXlBZ3YwVVJUU1pFbGxPMUJ6c1J2Z2lqQ0p2dlFjU1J2Tjh3QXlwSEVpSlpsS2djcHJBNjVEWWVLQ3RvZlNrUC1FSVh0OEhCNnNMVTBqYm1iazJJSzFsVkdNckxJcTMyYk5zUndiVERlc3B1R05ha1ZMWTlQQUhmd1BpSDZrUHRjaFdieTNIWFZSVldERktSdG9NWGdiakJLdmVlbmg5RkZSZjdiemltZWRrUUN1T29MWG5xc2VCSVM?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "4ee41d0463ac",
+      "titulo": "URGENTE!! Contratos offshore em escala 60 x 60 demanda vagas para marítimos em águas internacionais. Salário de até R$ 2",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSmtBdlltNVdpd2c0a3JJVXpvOVNLTVU3alkyMGtOSFJ4MUdVM3A4dFpVNVpTLUtKVFhabkt0dkxFdDAyZ0lIbXF2d3YyZ1JSQVdHWHdDVDdfUVphaURfZC1JMm95SWUtQVdQWEQ5RTJCWkdWYlloNTd5b3p4empGWWl6LXNZN1NnUDZGYUJhVG5wbldGVEYwN09mLUt6WXNTVTVOWm4yRWJWVTA2UHB3VWxETG9JUmhSallYdFVYVWM1eV9NdUMxMkNlcXF4Y2I0bUdaUFBSSW9SYXk3RWxnS0wxV1NlMWJMODJDb21KNTdkSDZMbEhyVkRKbzhxZDc5Mmc?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "a96aa8b333d8",
+      "titulo": "Baru Offshore, empresa brasileira de navegação e serviços marítimos, abre diversas vagas de emprego, oportunidades para ",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQbEMxenNKRjVpYXZTY2VkbnVOdGIxV0EzdXp4RTYzWndBOVA2RlNNRlRsYmNFV1JxSFA5NDlBN2FLcGdMeEIzRzY1V05UdUZoYk8wODFTV25qOGhHRlhScy1oeEExOHhBRGVENmJheGNyN3lqbUU0V3NCbnFWem5rMGl5S3dXQW9RNFZnUkV5MHNySzRnT2V6cDd1MERobkdYWTFtTUdaTlJmSTRJaEFJYlBINi1mWnlwdzdHMTRtUllMTFdKX2wwVXFSblpPQm44MWZkcTEycklycDBkdGdkaXo0QnVLbkk0QU9TSTVvTDBjM2RvQ2NLdGVnSHptdW5zRHdrY3ZZb0Z5LWtHODJNSWM2M2FMT3BPWDctUmxqcWVkZVl2MzZScFVVb2xOSEJiTWxaendPR3BZYjlERlFwSUJXa0pIMWRQeWM5Qw?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "20adcc4ef452",
+      "titulo": "600 vagas de emprego em Macaé para trabalhar embarcado, demanda candidatos de ensino fundamental e médio nas áreas de ma",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPazlwdUpIVVpxRVExX0U4eDJGNTdqNkZFWWNiZndCSmdRa3YxNnVRdXdwMkZySU5vWnMtVVQwZ1I2eGdNVEFKMHZKb1dsb195UV9EZno3QzlxMVJUWWFWQ2xQZ2hELUdYclVTUkJIemlaTzNUc2YzbS1mTm04QjBPcXlMUnhRU0pCamkzREFsZXhlUG1OOUw2bElQUXhYZnFwbWtHcTBwVEFJdVV4MkNhSDhIWDZzd1ptSVRycjBiV1FBdmttTHJIallvWnYyNnpaYTJBdGVydjR5RjBHU3l6TDRSamlBeWNQYUxMSm5RUmhGSFV6WHBtLUdHdjlVQUFGNXUxdk1rN1V1Qzg4cTVJ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "3aec9d7281a6",
+      "titulo": "A Ambipar Offshore está com vagas abertas para Analista Ambiental JR! A oportunidade inclui benefícios como vale aliment",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxORUp3V2lvNVFqSk9aOHZFeWdkMVJNbEZVN2tuR2ZLZG9yNEp2cXNadVVzNnR3SFJtREhKU2JocWx0Q0FxZk50cXRZd3JwS1ZsLWF0ZkM1aVI1czBSQ0s3VzZsR0cxUFN2MnBVQjZndTR3RWFCbGpKVW5vWkJrTFJUVS1ndUp4cnJ5WFRjT3QzTjM2UmlRQms5NExRUDRBMUpCT1dxbHlya3AzS2hZRHZUcXpkUG9FNkZZNjNEbW9xakhQMGI3XzZOTklaQzVURTI5ejNWWk1pSVRBdkVqRUkyR0c5OUhNUjl6UmNFWHZVNGRLS053VjZQc0tVUUNfUVdXYS1SSWNjdmFhRDdVd3Vod0NuRnFDUHdrOXc1STNNVG95MHNGRWMtSFVoRkRWWndpeVpWUXRXVDNFajVPTlZTQVBOeXVSN203aHNlU2JkZy0?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "94259704c9cc",
+      "titulo": "Vagas offshore com contratação imediata para UMS – embarque já - CPG Click Petróleo e Gás",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnNhNEVBNll1eEpqSkxNOGhUVzZVWkpxNUhjTUZWX3QyaF9RY0JGYm5FRTBKWnZrMGRHS1ZGLWlXX2NHYzNzOVlzcWVnWGF4cTFIZjIwT0lSU2trTHNfMDVTbVNkSENqRXdkVVRJYUhzMUp6ajQzQUtueXRiODhqSFg3dlUtMGxrRFpIOEY0VE4wQXFXWUh3a0pnOFBsTmhtb0RF?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "1023941db330",
+      "titulo": "Escassez de mão de obra offshore: Vagas para brasileiros que sonham ganhar em dólar nas áreas da construção naval, quali",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOOHdYQ2pxTHVvSEdpRThjX0RWMHRqbWhTb2pWVUZXa1o5WjBYdkRrLWhrTlR2ak9rNXJ5OXQwM094aGtCQzZVMm5SOWtoU3FKWi1BV0czUUxTN3BkbUJXVlBaX2t0NG9kc1c2c0xtR0lWc3k4c3M1dnRrTzNQN0FJMzcyalY5WTdjYW9mVXZ4emdnTmxpVEJuWmp6MjFMcnBLcjBRLXowN0VpeWt0LWkydWtheDg1aktrc1NPVEJub0psQUlsX2wyQWlBaTJmUEpuck94NEpLTFZFY25leHRXRHpWOHlLUlhTck9acUF1VkdHUno4Nm1VZWpRQlZKTDh1VElyS1pRY09wN1F3NzF2NFl1eG1CVTR5MVY0MU41NGJYSjdLNHpSVGptSEZpa2E4WVFFX1JzS2NRdw?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "cba03f7d6167",
+      "titulo": "Baru Offshore busca profissionais para atuação em alto mar em diversos estados; há vagas para Eletricista Marítimo, Técn",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMncyNHAxVUZsREk3TktyUGw2M3dDbjREQjNZdjlnZzdyUjZLc3NwM2p1NEk5R1duYWN1WTk5ZkhLMzVHYkhBZWhtUW1JNW9kTWVjSUpHSlNJMVdMRXExaGlvTjdRYjFLQ1dnZ05FLUxGSDFZVGs3cWtuR1BGY3VYdXVPcFNNS1RfNjd0aWpaMDRXN1RxR21kVFg1OHdsNHhFQk01Q1JqYVFwdThnNzFGbHp1MjZOMjNVd20zclFCZHYzWHVGNFUzZ2ZDNW1Ma2dFNjU2NXRwM0phaFplc1NjV2FmSXdxSFhTZnBINC1zWTV6X3NKNm9QWEJpc2VUSDY2c3RzRDdrRm8tbDBpRXhiakpleE8waHU0eHRXdmZlc3pxYU0wYW9sYm5mVnJDVmpRcmJhZ2J3?oc=5",
+      "keywords": [
+        "eletricista",
+        "offshore"
+      ]
+    },
+    {
+      "id": "1a3c9c52b214",
+      "titulo": "Engeman oferece vaga offshore em escala 14×14 para Técnico de Elétrica: oportunidade para trabalhar embarcado no RJ - CP",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjYzVUJLcmI2eXNiMGk5TWF6VGdBNXpXNDBhSDh3cnVackZ4eU5fZFZtZktORnROT3R3WVNaWXJZcWQzMHl2YXJVdFYxSUtWTkU3cFdEOUZqM2lHNUpsaURSckRBMzlydndwU1FhM29pTjJrYUptdWFyRlAyOHU0eDByZmh6MDcyQzFRa0NrVW42cmc2N2NTU05lNVNwRk9NRmhoVmFNMjhEdDNnVW8xY1U3d3VxNV9ac256Z2xOOHVSM29sVXdna2E5VVR5Zw?oc=5",
+      "keywords": [
+        "offshore",
+        "embarcado"
+      ]
+    },
+    {
+      "id": "ed9140ef29bf",
+      "titulo": "Vaga offshore em Macaé (RJ): Ventura Offshore está contratando Plataformista - CPG Click Petróleo e Gás",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUlJczlSLV9GRjh5Vk83Mnh5eUJ0MXlaLXJBVm10aE9hLW90aWJiZmJ1ZERCRExfZnZNakpZNTFOZU02MGdsY3NvS24xRWlPaDdKY2dFbTZZaXg2eXFQZ2FUU01pRW1DMkhadFFwQVJlLUhGdTJfejBTSjlDOExNU0pzbWpieVZhVV9HaUw3QS1nQ2NudS1QTW9ZUTIxWW55LTR1emJTNkJGanRXWjlxSVBScnJReVhtMnhHSmRkbWM0Ym03Tjl6RVBJYw?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "64de2fcb6a82",
+      "titulo": "Bristow Brasil abre programa de cadetes para jovens pilotos de helicóptero com quatro vagas, treinamento estruturado e f",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTjMyX2cwT2xuUzZNVlZacGg3a01vWWx4OFJCTmszblFELThrVGMwNkZPS2lvZlJob1BnNU1jV1FfMlZEUDkzRmNXUHdlbms5LUNZd0VhZ05MbjdXdm5abmdveUQxT1RhVHl5eTJDcWdoVjM1eUVmaVFUTmlsSG44ZlBGMk5adnM5WGNucV9fUWlBZVdQb29xdzlSUUhGOHAtd1BvYXdyZ05ucE9HYXBuSnczX2hkX3lhSnRYanBNek1qdENEWGNydlJTcXFyNnF6cnFxaEV4NzVLLXBRdHZSdnEzWV9XUTJHTUN1R193T2c1TjhTRmFnYl9lQUJkdXFQdThHczBUN08zeXZRSWhVZTdEM2QtYlpOWkdPRW1NSnRvajlCbHE1a0NDMVprVDNHYWlxSg?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "18e7c4339c2f",
+      "titulo": "Engeman abre vagas offshore com escala 14x14 e oportunidades para trabalho embarcado - CPG Click Petróleo e Gás",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2EtbS15MHBNLUIySDdmWWRYd3dNSmV0b01CN0pmU1dlcWtPUWNhNE5oN2pVUU5PdV9kRnFQdjlHQ1kzdHlYQzEwWWZZSE0zQ2o3bFk1b3lrNlpJOVNKWnFqWGJNOWhDbUlINTFILU9xdVNNUUVOanROdEVHdWNQazItM3Q5V0JMWng4M3Z5bElzNVd3bHBHU2JLTWhYMjBySUxCd0lHS2doaVppSVppZ0tOZElBX005aGFhaWs3U0pjLUU?oc=5",
+      "keywords": [
+        "offshore",
+        "embarcado"
+      ]
+    },
+    {
+      "id": "a17b5222e4e5",
+      "titulo": "Actemium abre vaga de soldador offshore em Macaé e coloca ensino médio e 2 anos de experiência só como desejáveis - CPG ",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHlqcnRlbld3YzRIb1RIQS1Ta2JVbUZnOExyRWhzR2RYbWRvUFN2OFRfWkFDX2NLUDdWUUVrb05IQ2swMnNJUGlNczZsR3Ytai1lMU9JanRNV3h6ejhrZlEtVy1lSkY2OVVmbkFsNWFyc0J2V1JxcGRWQUplb21taWkwTm1xR28xaWpHb2VldlZnTElQdTdYTHRiODJFNnNjWlVaSUlBc2pWM1FteFFrdU8xTFdPMU12Y3F5cVpQOHBJT1AxZ3RmcWdMaFllcmp4ekVXWmk4VFd4ZjRBSTl5bUpVanVqUmhF?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "8de54bb7c0e5",
+      "titulo": "Foresea abre 43 vagas offshore e onshore em regime CLT para níveis médio, técnico e superior no Rio de Janeiro e em Maca",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeHM4WGhzeWw4UnRKVVlCcm94bHB4Tkx4N1JvRkgtVjVlbTVSOTJNM2dFcVQtckRCMmRWOWlmLXVPU1FtUFJSWHlpRHU0NFFfSE1wTUYtX3NhaXRHTHJ4WmFJMUdIN25XNFFMNnJEcXh6NFlXa1laemZkanFJeW54LXhQOGtKczdKMmtqbjFvRThnM2Z6R2NsczhablZzeEp6bVVPSjB2Z08wU2VmbF9JY3RUTTdGQll5M0hqbjg5ZmFaaDlCdjUzT2YxRjY5MXAzY2M1bkpVa1JHVVZJOWlPTmVyTEZMZTRqZ3c?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "c676f1bf11ad",
+      "titulo": "Oceaneering abre dezenas de vagas de emprego no Rio de Janeiro para trabalhar na indústria offshore, confira os requisit",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWWlFQktTaVpxVG91MjhMS1plSERBN1YzQkV1ZU81cm03eVJiS2RJcVZxVDBrUmpDTXlYbDB3emlwTUZKeXlaQ2hFRmcwczhXMF9wSDVsRkZNZnhXQzQ1d3pQTE5mX01JWFZaRkRBb0prSlRtenRGcW1EUUZtZzhmRkh2Yy0wVkQ0MkVlOEtoNjJ6TkViZDNWYVRzWVkwU28tTmVqRlN6ZF9vUWlPZEFxa1JHWGwxZlF5U2FTLW50SkZoenVXMlRXM3R0UXBoOFo5cmoyNFQ5Y2RkS2l1OUVVcElLU1lja2Z2SndKMmVlbG04U3BOOXN3M0xWeVh0RVEzb0s0QWRGV1VDdWZOZEtCVEpNWWhORkdvWmhfTlZR?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "4cab875c0c7e",
+      "titulo": "Não basta saber trabalhar nas alturas: Siron abre vaga offshore no Rio de Janeiro com contrato CLT de 45 dias e exige o ",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPMHM4YUhJZnJVRTZ3bnNESnoyRTJxSjhaR3VDSHdtS0RzM2ZFRDVpczNxamlRVnhEYXFXT09ENDAwbWN0MTRmbEZCTzhfdFVuamtwX0J0TGRBYmYxa1VaSzlERFRTY3FFRFR3V2tIbFFHQWx5Um1talJ5NEZuUE45aF8yNlEzT0J4NEcycHJNcE1kRW8tRENlUHhReWw1RHdQSGZrajNoSWlWLU5HdC1tQnJFaWc5TXZ5eFpRbl9ZdE9nNkl3b2xRWHhpZ3h5cHlqZ2Q4ZTBNSU5wTFFiWURhR3E0RjdTeVZzeXVLNmJVX2xCNnRtcHhBUE5ibnJVWE9scW95SjJHX1JpOFU0QVlqNXBIRjhUQy1zYVdXVDFPblB4NWRGMUJIQ19hSDZsQVJzRGN5dHdyR0p5OW9SUUE1aW5CZGVoOVE?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "52c335a4c002",
+      "titulo": "Multinacional francesa reúne 59 anúncios de emprego no Brasil, com vagas para inspetores, eletricistas e técnicos em áre",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVWVMLUQ1TkgwNHFSS0pPc2Jpc0JDY0FXSmxTakhTd1pSTUxYcERsR29YdDNwbWhKSmFyRHJrZGlYRENaMjJIZmQ4R0JTYkJVT3VCaUY2SDU5dmVFRUt0NUQyUzkyT2Y2aEVGaWo3V0xES0FhMDYtbzNRS3F6WTdCeVY0NVk1dkFseGNqYjhTZllxSkRZSUVHVy16UEM0eXBsdmROUUNTMTlLUHNGcW1jNkRhT3lYWklmV1UxVXJlMnlKTS0xbnZRUnJJWHVIeGVPNmlWdVF6Tl9hb19CRXYtZ0dveVhsMnBnUDUxYlpWRGpJQ2NmemdGTFlVaXlHX24xZWl6a0hJRUEyMml4Uk84SGNR?oc=5",
+      "keywords": [
+        "eletricista",
+        "offshore"
+      ]
+    },
+    {
+      "id": "df0aad83dae3",
+      "titulo": "Brava Energia abre vaga para técnico de Segurança do Trabalho offshore no Rio - CPG Click Petróleo e Gás",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYU55SWRNN2NldnBfeWp4dnVOUzN2bFRzNnJfV2o4TWlYUkJLT3BxM0ZWUlNfZ2JlazNQX0Iwdnk3QXBSblZlSWNuOGw1blBhTnYzM1dJY0syekg5UWUtTXVDUDRIQ2xjcHVtbXQzdU1PUGJ6WVJzbVdyak5NeUVaMmV5RnJOZVg3YXJ6TUp0TVZxNHBTSFB3OEZwd1pQMWtxZnRCRjJKVVZ5VWlLQ0xHOVFMM0FDUUN4NHA4ZDZyVm9DcXRtb2o0OEJPOEdLbDVuU0pINWkzLU1RVmdlUjlWbkF2RFBSc2t4NU1rQmRIU3FBN0E?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "69fc294e1f45",
+      "titulo": "Quanto ganha um enfermeiro offshore? Compare salário-base, escala e adicionais em ofertas reais - CPG Click Petróleo e G",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEtiY0YzUi1OcENnZWpwTzhZTE4wTTEzUmVLLUhabGc4bHQ1b2JBZl9qQVpmRFlhSUxUYTZ5Ri1pZWtCMzZhTFhpQTdoLVVoVHhKTG53Y2pTZ0dQOV9JbWhhT2QxblJ4OE1GUldCUS01RXBJMUNVRWl2UTN0QkJnNXVHUDRuRHNMVk9HODdfN0ZzQ3oyUm1Jbld4b1RVbTZJRGRPTVJVRGtvbkYwNzNTWk53OXZmNXBMUkhiR1QxaFhhYXNQbDNWRmp3TzhvVGc?oc=5",
+      "keywords": [
+        "enfermeiro offshore",
+        "offshore"
+      ]
+    },
+    {
+      "id": "c8c1d5fafc89",
+      "titulo": "Inédito: Bram Offshore divulga novas vagas de emprego para taifeiro, cozinheiro, marinheiro, comandante, chefe de máquin",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUWRQeUhCVFZ5VGxIbFNBbWdzR1RjeGdaRkhDaFp5dXJaMFhueEE0am9Mb0RXeEt0N2d2MWhUN2hoem8wQ0huTGdLaUhFaldhQ1BwVjBoaURFZUJpWW5iS0JRTnR5UHo1Q21iWnB4czhlRG9jTlN6OFExUTlkdHlmZXFKNHE0em44MGxYS1NVNElweWxQbkZTNV9mX1ZlQmJ5Y0VHRHNmb3FkUmxvWDIyXzQ3MDRkdXN3VjczSVJHek80SzhhQ0tKaTJBZk9qMlUtYzM0SW1EMEFMWDlTekF4TWJGMkZGcDQ3cnA2RDZCZ254d2hBZUJRRVJIbzgxNmxseTc0VkJRcUNJc2RUa0JxbDY1bk83TFdxaHY1cEFwbTBvOWpkWlBMSkRPeDhqSEhsWVNLQ3Fvdnppb19WVmdFeVJNRUptMVJ1Zm1Z?oc=5",
+      "keywords": [
+        "taifeiro",
+        "offshore"
+      ]
+    },
+    {
+      "id": "f834435fa042",
+      "titulo": "Vaga de emprego offshore na Seadrill com salário de R$ 13 mil para trabalhar em escala 14×14 como Oficial de Quarto de M",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUjJvQXItb2FhRmh1XzRkUUtPX1RxWTh5N0IxelZvemUwWkJPZ3VxTFRoYzVBdUhhRmt6QnV5dXRrN2p2V0dyMWl0eUthUmlDbHR3dkFwZGgwWlJQeUNFUDhBdk5qNWVmWXFvR3p0aDdEQmtJTEtOeHMydzBMWnJ4T1ZiMGY2bUkwTGEyUkZ3NkM5aFVWcnZQTS1KNWVXTVFGQ2lBZkZYVlhNek5sUkE0QlYzNE0yZF9VMnpjV0ZxMDBxZXRBNjBqNl9ELXdmNUNxdWJXMQ?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "52b66ca2225c",
+      "titulo": "Vaga offshore imperdível para o cargo de Primeiro(a) Oficial de Máquinas: Subsea7 anuncia vaga de emprego neste mês de n",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRmtHMjJ5bmZJZktpTlZuaGJoRW1VYlRnOEFZbXJNdUZUc29QTUVpQ0dRUmdUc3BoWW1HcTloOThXRGtkQUpOUFVORldUbW0td3pLN0ZzZjNjbmdUYzcwRy1TWFcyeHh1S3F3NDl3U2FVd1pDV0M0a0xwMnRFSG1HelVzcW1SWXlZenA2Q21lMTZZYXZud2RwcG5iVGZOREV3QXN4eHJiTEdCZGxvUlRObF93T25TMHBhSk1GTmNBRVc1aDhQMzNnOFpxTDM3bDZmX21PSGFfNUVtSF9yZk5Jb1RBSHZHdnFvVDd3X0l1a0V1c1Q5V1ZBRnE5ZllVbXV2MnRVVVl2MFZkX3FzWkZLX2JGb0puaDVwbXc?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "ce06a2b11ddf",
+      "titulo": "Transpetro abre 386 vagas para Marinha Mercante - Alagoas 24 Horas",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUnVDei1jQXFYMFFPWmlhS2E5b1YtajJkdHExRkhtaGkxbks3Rm9OM1RlMDVWbDlrR1V4MUl3RzdVb3VsYU1wcFRuTFRBRVRwWHMwa002SHZYODRJNzI3bURoTExVSVZsYlRLMng5LXRjRWlEQmV6WkpyR3prcTgwbUp0RkYzaVBIM0cxVXdmeEhBU0XSAZgBQVVfeXFMTW1GbzJxMmJrY2pLVlgzQ0tSTW8zQ3I3N0w0SDE0WW9CVkZFczZEOVBsOUo1djFDUUdWZXZjM0MzVXJEM1JkVm50OHRJYTlKQVlFb3Z5Qm5JZVE3YWlBMG5UWWtIdUN2Mmx0LWFXbE5faUVHWXk2RmdqYjhvV1IzN2wtQ3hiWkVzRnQyODd1RlF2czAtOEtlUDQ?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    }
+  ]
 }
