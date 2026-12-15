@@ -1,8 +1,98 @@
 {
-  "updated_at": "2026-12-14T08:06:11.684640",
+  "updated_at": "2026-12-15T08:00:20.189646",
   "stats": {
-    "total_vagas": 0,
-    "vagas_hoje": 0
+    "total_vagas": 8,
+    "vagas_hoje": 8
   },
-  "vagas": []
+  "vagas": [
+    {
+      "id": "1feee05d2deb",
+      "titulo": "Marinha Mercante abre 60 vagas no curso de Aquaviários em Manaus-AM - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRTNXODRwOTNvamk4Q1FDNWFTaWZaMnpQVkdLSjdWQkl6dzZFRmNzSWZxQmxQdUhMeVpuUUdfWWk3eTdZZDJsZlYwQ3ZjVUlOdnpnaWh0a3pWa0dyNlZCcG5Lb3hHTFpMaXB1NU5sMU92WmtuQzVhZkRJR2xOVkd2RkNxNndLcnRaekF2b1dwY1l1Q0M4cWx0UGFPOUxhY3JlSzJFTzEyRDJsMEVRX2ROT20xa0VRZDg2QjI2NGRQUlREQQ?oc=5",
+      "keywords": [
+        "aquaviário"
+      ]
+    },
+    {
+      "id": "78eaad8a3fd0",
+      "titulo": "Marinha Mercante abre seleção com 45 vagas para Aquaviários em Manaus-AM - Ache Concursos",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3JqYTJMXy1pYVZ0WC0tdWlXN19tMG9UdkFmX0ZrM1N6RldtS2lTT1Y1bmVUYXR4TUVnZ1dmSTF5TjRxOG16SEVjOHNYdnppWmktNF9sVmloTkk3NXFMdEo4WWZHY2gxMV9MZjZMeUU0SUlkOHRSX292NG9IVlY5NnFHNkVCRFBKOV81a3BfMXNBYWc1cDBCakpQUDZYVXRsRXh3?oc=5",
+      "keywords": [
+        "aquaviário"
+      ]
+    },
+    {
+      "id": "b96bff03fcac",
+      "titulo": "A Etesco empresa de perfuração abre vagas de emprego offshore, oportunidades para segundo oficial de máquinas, operador ",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSTRsWHg1WVdiTHBjbHh5S1Y0TUlkMEc0elZPdGJiYzRWS003ODdUclZXT2U3TmxzVHFUVFRtY1FOTWExT2xtd1hWU0tvTG4xV1kzbUNZSVNUcTlmc1BTZXRkU1RZRF9lWVQ4emNSSXczTlJUZGo4MjB1UzQ5QkM2ZVl6ZHhtRjEzcjJuUjlQbXRsT0tCcUl3WVlIWjdXc0ttNnJ5Y0sydFA1WEh1aVV1S0NCZ1NVSUhmQi1xaFQ5eGwtWFhOZE5NQnVBNTZ4LTh3T1dEOWRXSlhhd3lyNnJDUmtBaDZmeW5mNjhUc25oNlZlRDQ3RG1vZl9PYUF3Tk5XTV9Gb0N6dw?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "bd094d940223",
+      "titulo": "Priner Serviços Industriais está com 74 vagas de emprego offshore para ajudantes, pintores, chefe de obras, técnicos e m",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPSFZHc05BbERJTWxkcEtRSXA4eEVJX0dPeGZYTE1wV1pmenYzbXlDSG9mREs0RmZPRFJzSW9lMXMwRFdpbTBtanloUlpxQk02X2stR3VHblpQakZsdzg5TTF5cWtWaXl6Y2FPaFBnd0o5bVNfenV4RFB4TDA4bHpJSk1ybVlsdUVxNFBVOG1RdWlfQU0ycko1dHIzWDFvcjY0cElmZU9LMlF1UVYzWmJQUHVwTUZnYk1LRkR5M2owbFQ0YUp6QWRzWnVUWjZOMjc4VHU1clRCTngzM1lXaGZjclhlYW1MTy1fQ2pOQmRDYkR2YXh5WGplSzFrRkQ2R3VFbVBIOHBXdUw4REFiTTZFRXpvWW1ZSUZyeEoycXZyRi1TZVM0X2s0c2h4c09xVlc0U3hTaWRnN2lKWGQ2d3M3SHpWM3VPTU5WNmc0?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "0680e42a2522",
+      "titulo": "TechnipFMC: empresa destaque em projetos offshore anuncia novas vagas de emprego; oportunidades para técnico em montagem",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ3ZaWGFlcGVfME01dzR4LTNyMHJxaFFyaWJJSXNlWVpSb1F2WVc1eFpIem9zWEt5dUROUDdKd2tjOHhqLVhxWXRubFFMLTVkZE55aEp3S2xlcGNJYlk2RXQzc0oyNGhIa0Q2Q3F0UFJwakRkRkRmT3FydjhEWndxRVZDREtRUUNfbEZmSmg1cEs0RzEyTDBvR2xXa3NERHpDYWQxUmM2NjYyU2ZkZjJ4amlRTF9sQi1JLU1xaHk2SGJVX0VCakpTY3BjYzlJd0J5QVpNX0JUY2NCR0FXWWpPQzJ2M3BQdzZEblhrUjZ2Rll0SzdlY0RsSVlWdnl1R21LaXBFRTdoZnpQMkpydGJKNA?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "88208971f9a8",
+      "titulo": "Ventura Offshore recruta para sondas de petróleo em Macaé, com vagas para encarregado de sonda, eletricista e técnico de",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdlpZYlJsNWUxeEp0UUlDaEhBdFVDUEg1NVR3YU1KU0lmaERxWmRuV2NBZUNveXlmM0REUnl0b1lGdnU0N1pmd0VWb2NyWFljSWtpYkRJUUVWdHJVZV9YS2Z6QWo0aHkyWV95RXR6YjVOMDcta0hDcmFsdXZsTlJCZEc0Zm05TWRZZzhIZ1hIM1dBSml6TDdQbXFaRGJmMmlpekdveVdHcTNJM0V0Nk1lT0NVVFNlVXBNUHUwNW1YMFZXRDRSM2J3UzhVaWZRNUV4OUFYcXBGQmFYb0JUeGw4R1pvTnJMVUJoODhwY0UwX1pjQVAtUm5QZ05lRVJlTEE?oc=5",
+      "keywords": [
+        "eletricista",
+        "offshore"
+      ]
+    },
+    {
+      "id": "9a0b9977d86c",
+      "titulo": "Multinacional DOF abre vaga para quem quer trabalhar embarcado em escala 28×28 como Oficial de Quarto de Convés em Macaé",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOHQ5WlhoWmViVDltLU9lakxMalRmaGQ1ZU5fLUQ3UVE0VElwMlA4Tk90VDd6X25nZTNON2NybURLOUM1T3VOQXFxU01rV0VkZ1hCbTRCYnJnOFVfQkpob3FkQzl6S3RrSnduNWh3VlZxVFlsMFhJdjN4Q2t1LUx1UW5FVlBTdHNLeHRWVTAtWlJNSE1YZEl6N3B1YjlGUGVCc0YxUk10TlJWelBKVjlDWkk4S1otQXZFS2I2ZFZjdzM4MEhraDZ0NW1GeVhPSWV1cUM5RERBNUxDMkZIXzJsYjhveVcyUmw4T0dHNGUyX2x6VGc?oc=5",
+      "keywords": [
+        "embarcado"
+      ]
+    },
+    {
+      "id": "e30ae239e3cf",
+      "titulo": "Vaga de emprego na Engeman com salário de R$ 4.086,08 + benefícios para operação offshore em regime 14×14; necessário te",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQaEhsSkpYLXBZZGd1Q0otOVdIbzd4TWJCdVdSdGhyWnQyUF9LRnFoZi1VbW45ajFoeE5xRzFuMDFlTG15ZmhIY2xGbGkzRndLZmwyZUp4NmRMZFhmcDdJY2s4M3l4WVd2YnoxY2RLLUFEa3B4YmpmOGVfQ0FZQ3RVZDN2MllVM1duUnR1bGpNSGsycXZQZFVGU19XYURNS1dWUnRDdHlVVnRBS2xKVFVOVXNkS21oQjV0OURGUjZmajNEbnphM3Z1RWtsVl9IWjMyTlVYVGtzcW9NSGx4bFAyRmFOZlNEUFJQSi10NGhLczlIOTIyQWpxbTJiUzNzN05xRkRQdzlfR08wMG95NElhU2FMc1NRSzNJUGNsM0lPZ0xmS0E?oc=5",
+      "keywords": [
+        "offshore"
+      ]
+    }
+  ]
 }
