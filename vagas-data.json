@@ -1,19 +1,30 @@
 {
-  "updated_at": "2026-12-16T08:00:19.797697",
+  "updated_at": "2026-12-17T08:00:18.596581",
   "stats": {
-    "total_vagas": 1,
-    "vagas_hoje": 1
+    "total_vagas": 2,
+    "vagas_hoje": 2
   },
   "vagas": [
     {
-      "id": "fdb9ccbcd837",
-      "titulo": "Concurso Marinha Mercante 2025: Sai edital com 374 vagas para Oficiais - Ache Concursos",
+      "id": "f2d0ddc61ea3",
+      "titulo": "Altera&Ocyan recebe candidaturas até 8 de dezembro para operador de sala de controle offshore em Macaé - CPG Click Petró",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnZ4OEYtUThGRmR0LUgtUm56Y0k5WE9RY0xDQkVxYzVEMGRxcU1aVy1tMjdLNlhOYjZvWjBfbUJqQ1VJSU5rZEJvdzNEVl9OanNUbmhGR0JGbl9SYW5RSFF4SG42b25kdjV5RnRuY3A5b3JCX3ltc0RfRnVIVnlCZ01Lc0EtYjdTcWNNSGc0MXFsSTVybk9Qa3dKdHFvVlg5WWtIeElubHczRWxlUDhHVWlHX0pVUmdhWWxN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa241RHItdzZXTHg0NFVIMm1tRDVqOVpIMHRvSW1sakdVaGY1Q0I4anJVVm1ZejJZakZSNDcwNmltZUdXME5ESExhQlVCazd4VnQ1TVdKUFFTcEVPb05aMnNvLVltdVFGZlYxS0VNSmI1ejRsMFc0NUpGTTRKSk9KM0lBUV9kX0lUdlk3eWVObUFHYnFyaDZiYVN3V21xR29Sc1c3RDFidFVfNDNFbTYtUHVTMmlvZ2l1WTJXaERvMkQwM21FeHRibTc0b3BvMEswZENHRTRPUQ?oc=5",
       "keywords": [
-        "embarcado"
+        "offshore"
+      ]
+    },
+    {
+      "id": "cf2afe91fcac",
+      "titulo": "Vagas Subsea7: 9 offshore e 11 no RJ, com marinheiro de convés 28×28 e técnico - Petrosolgas",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSlNfZFlPUjNCdXc1LTRYdVN3R3VFMnBieEJWQjZfQWc0VzRuS3IzSGU1aTBlZ00wZk9JMXJrN292MzFGTzFKbW8yRGRweTJQSVIyQ3h0VWpRSXF5ZEtLQ0QxdmJYNnc5czVGc2VB?oc=5",
+      "keywords": [
+        "offshore"
       ]
     }
   ]
