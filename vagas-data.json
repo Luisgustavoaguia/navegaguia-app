@@ -1,43 +1,40 @@
 {
-  "updated_at": "2026-12-21T08:00:19.814293",
+  "updated_at": "2026-12-23T08:00:18.339905",
   "stats": {
     "total_vagas": 3,
     "vagas_hoje": 3
   },
   "vagas": [
     {
-      "id": "0f144660f21c",
-      "titulo": "URGENTE: 40 vagas offshore foram disponibilizadas para taifeiro SEM EXPERIÊNCIA para atuar em Rio das Ostras - CPG Click",
+      "id": "68a149bed6f2",
+      "titulo": "Marinha Mercante inscreve para oficiais. Há vagas em Belém - diariodopara.com.br",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWJJTVJ6cFctdWh2RklMSkdFN2JVZFFncGY2ZkpPUUdsZnRhcWtRVU1qd1kzSUgwbElqUXNkaWRIUDZYYjhqbm01ejF3N1VhUUo1X0t0RlR4bFZaRUZuakhkR2lva0RxOE1JQWFSWk5IVDVhRDhpUXAzSW9hWHAtMmJ3bXBWcFpyT0ZBeHVnVkVFUlJwRHVTMmphaHpTM09UX3pVNF9laEE1ZVJsT1lzTTlyeTUwMElPVXpKcGpPTVJVM2Q0WUR2MGtWLU5KRWc3b2NXWWlJLWw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlFjcUhIcGthbVN1NkJxS094ME5sWnY4Y3dQajZmN3g5dHdNSF9Fa3Z6Q1VqcFJjS0hqcXdkM0RkVDRNNHNLVmxFMXlIX054OW11S1B1YjA3amZVZ3NUTFJDaFRpTXMwaldrN2ZnUmx2WlR0OFJtWjlCUzlRWkpPc2J2RWJidVlUbFRNWEZCYWlvOWFUMjFmOWVKTV84TGhkd2tlN2g5TlBRdjg?oc=5",
       "keywords": [
-        "taifeiro",
-        "offshore"
-      ]
-    },
-    {
-      "id": "16789926244a",
-      "titulo": "TechnipFMC abre vaga offshore para quem quer trabalhar embarcado em Macaé como Técnico de Serviços - CPG Click Petróleo ",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTlnM1ZWZm5aY1FQejRUU2Fxdk84VUNVWlNQN25pVWFRWW5EOEhMX0lDS0JvWWVSVldjVnpDb0lmUWFMT05jVmt4QTNjWTNrbG0wbWZtcnFqQ0s5eHNWQk5Jdy1DWVM2S25TREh5OGdGeGY0eU9ZcVVKZnF2YzdKT1otR0w2WDJObEg4R2F2NHVZRkdrSGtSNnp2U2ttaV96ZWRKMEt3?oc=5",
-      "keywords": [
-        "offshore",
         "embarcado"
       ]
     },
     {
-      "id": "64c5c015cd92",
-      "titulo": "Grupo Bravante oferece vaga offshore em escala 7×7 para quem quer trabalhar embarcado no RJ como Marinheiro de Máquinas ",
+      "id": "8d0f7684ad55",
+      "titulo": "Concurso Marinha Mercante 2027 tem Edital publicado com 50 vagas - Ache Concursos",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3R1N3hxVW56dEJYODBWbmpBajY3OGdnck9yenR4YlJ2ZlhVZnNiUTdiZkZORTBwblpSRGJRanAtZ0M5cXhham1KZDZ2VnIzNkJoYXQxQzBwbk9yTGtXTTB2X1gwcnV3SFhBOVNSeGhIRElOU0hTMkZmT3BUQmFZejJhZUZ2bEl3Um9aVkJhN3RZdk5sWnNucVZlZE9qVU1NUjk0WjJKcU43UjZwSDc5OW9rQjFmaXgtU3JURGNWdXBMN2ZvMmJzaG5RYUF1dUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR0tBU3ZqVV9nOG5VWHFoUEE5OU5vdlBDVUpIQjdteFNWOGR4Q3FwbUFhSFczZ3RhVTRpYjZzeDZ2WkhZUmVveGpsX3RhSHNlUHd4ZEhIRjBTUmtaR290cjNLZnluRHpOdHBWRXF4N0lnQTZzNkkyMHZmS3QwZnU5WXlEczBOanV2bkExOUpNWjNBck01WVMtVFJHYW9wcFJrMFlpUVdraHJrckE?oc=5",
       "keywords": [
-        "offshore",
+        "embarcado"
+      ]
+    },
+    {
+      "id": "0c3131997c60",
+      "titulo": "Bravante reúne 14 seleções em três estados, com vagas para marinheiros em escala de 7 dias embarcado e 7 de folga - CPG ",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWElFOUtIX01Eam9iU3BvcWd2TjYzeFg0cXBpVmZfb2p1YjloM1p5bmwwaGpKbnBZMmV2cFRMZk5ESjNoTzZ6OThmem5mbDZMWkVvMXRLSVcwVEVkQmdJdUkxMkhiLW5fLXItckU4ZU1KNHFTNHlHeXNTLUlremZRUzdNWGM2NXRkaXhMRUZDQ1ZkZmtRaGstVlg5OE16YmRUN1FOV28wMHJpQW5nOUxTVUVNMjZtTGpHWFNYMDlaU1QzY19SQ0ZBdGJIWFNlYzdMYzhaajZ1Smh4VjdlaTBIc1NnWmRZb0pX?oc=5",
+      "keywords": [
         "embarcado"
       ]
     }
