@@ -1,66 +1,8 @@
 {
-  "updated_at": "2026-12-27T08:00:16.610850",
+  "updated_at": "2026-12-28T08:00:14.294028",
   "stats": {
-    "total_vagas": 5,
-    "vagas_hoje": 5
+    "total_vagas": 0,
+    "vagas_hoje": 0
   },
-  "vagas": [
-    {
-      "id": "1e4879e00088",
-      "titulo": "Marinha do Brasil oferece cursos nas áreas de Marinheiro Fluvial de Convés, Taifeiro, Enfermeiro e muito mais para candi",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWHFhRlRDLWNCSndxUUxnRXU0OV9ySzlpVmtnRzQzWHNEeUY3RWxBY195R0ZRX3JUSG1DTWM0N20wR3BrNGFEM3BOS1B6dEVZM0otRDJPQXF5Z2ctRExiRUdVd0ZQVG9uWWQtcjBKeHdSd1lNOXNtRkVOUmV0TEg1NDZwT1NMUXI0dmFUb0k2U1lRci1JT1JHS3FaT2VyLXNhMlB6b2tUdnlYWTZ4dmhodVpnTWk3bWlMcDhWNTNOT3UxbmNUMkJfeE1MQnBsVjNPLWprcjdnM0c3cjFNdGZCdGRpTnRVczdtQlI4LWd2eFVFVHlnSWtxOEQ4Q3VOQVVBOW1hdG5Qclg0eEtSS0VuZExPUjhPVzQ2?oc=5",
-      "keywords": [
-        "taifeiro",
-        "enfermeiro offshore"
-      ]
-    },
-    {
-      "id": "deefda8ab828",
-      "titulo": "Cozinheiro e eletricista de navio: Bram Offshore tem 4 vagas embarcadas no Rio - Petrosolgas",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MQ2FUM2FwSXltT2hldFBEamlTb1lMNnBtSldYRlVtaXhQNm54T19lR1FJWm5NNDY3bWFBMmRlZ1hKcXp2RzlycXQxWjlpdWsxZWNaMWZvbDJjd3JnWnhmZEFLckRsdDNwMUVOcS1sSQ?oc=5",
-      "keywords": [
-        "eletricista",
-        "offshore"
-      ]
-    },
-    {
-      "id": "bdf5ff01dbb6",
-      "titulo": "Marinha abre 240 vagas em Belém para formação de aquaviários; inscrições começam em janeiro - Portal Canaã",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVHdwUnNNQUExYklNbW1ISi1UYU1fOTE0RUR4WXlFV2V0NFF0dnZ6RG84Mlg4TFNDM1U4NTVVbEZ1RnZuVlN6ckVXV1dVV2pCb2ROLUwtV0tiNks3ZUZoV1JqSzl1al9CaWFuanhrdmZLdm16cDB1MXVPVkNQTWVOT0tMUEFCU0VqSm9rUHJRSC1BZ01IeWE5dzFLdFN6bVFDeWhfWk1LS0xMQ0NLUEx1UmZsUDBNUzA5MWhPWHFaMkhQT0FxbDR1ckVLdUFuZkdHTkNndU1LV3lXZw?oc=5",
-      "keywords": [
-        "aquaviário"
-      ]
-    },
-    {
-      "id": "68d120397ebc",
-      "titulo": "Knot Management está buscando candidatos para vagas offshore - Petrosolgas",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnpLQTBQeFgzX0JpLVk1d29fZnM4c1N4Y2dGRXM3ZW1VV3BYRXFZdmc1eDUwcGJuMjVxdUx4dmk3bFdiS0p6eUZxanUwNjNnNUVmbnNYbnFfaGdRUDQ2VGRwWW5EQVdxMUNRNnVGVGZweFdTckZrTDhacDJIMDdCUXFXTmVURm9POXNSeEItUkNqZw?oc=5",
-      "keywords": [
-        "offshore"
-      ]
-    },
-    {
-      "id": "dd5e780d2753",
-      "titulo": "Vagas V.Ships Brasil: 8 seleções para trabalhar embarcado em navios petroleiros e químicos - Petrosolgas",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55VTVlME5iVlVVS0NobU5IUnU2VTdrd3NGQzRfWFBVUTFIU2dGeGRORHo0Q05ULVJkTUh1aWNIZDdfVWY2S0xGVnh1M1pNdFZrcXFFcHJjMVBiS1puZmNTS3lFUlVvZw?oc=5",
-      "keywords": [
-        "embarcado"
-      ]
-    }
-  ]
+  "vagas": []
 }
