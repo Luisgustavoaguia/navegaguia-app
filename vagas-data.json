@@ -1,63 +1,42 @@
 {
-  "updated_at": "2026-12-30T08:00:21.508767",
+  "updated_at": "2027-01-02T08:00:16.565240",
   "stats": {
-    "total_vagas": 5,
-    "vagas_hoje": 5
+    "total_vagas": 3,
+    "vagas_hoje": 3
   },
   "vagas": [
     {
-      "id": "a77afb293510",
-      "titulo": "VAGAS DE EMPREGO na Baru Offshore com salários a partir de R$2 mil + vale-refeição + plano de saúde + plano odontológico",
+      "id": "475c5a1240cd",
+      "titulo": "Vaga offshore com salário de até R$ 7 mil e escala 14x14 para Enfermeiro(a) em Vitória - CPG Click Petróleo e Gás",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOaWxJR3NRbzRzX3BjVUVaTURDb0YzSVpTczRZRTBCWUI4ZWJ5QVhGUHdqSGZiT0R1Q1BDSUFpYk1OWVVBMEFDbzlXWW1iZXR6SnVidVo3dEk3bDRHS1NjYjhZTnRLRnl5aFdSWm4xcWdsZFNEWDRzV0E1amVGUHhnWGgxVk96cWQxeWNyWkNGYXE5dXRGZU8tc3pQVjJjNkhwOTdpMS1DUVhtZEJ0c1ZnamMxRXY5dGdyMzZZSmROQmctNDB0WTk4bl9BeUdDS2xMZUF4aVVYOTVuSDdYcE9sOVRla2xydFFYODNybzhudmJUZDlDcGRUS1l0V09Gam9IaHM4VDluMmoyaEY1MHZRWTBRc2JEempOb0tSenlCd24yWnhZdDREOFIycmFZYlNjTFJLeG93UklCdlN2SmRB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaXNSQ0JaOHBCeVBLM2QtMkVmOEdiZFhfWHRNdkMwSnVWcHpHaFlTQ0g4ODkzUTNnRldQZi1vWXJ5NVJwWmNkQXNzX05Sa0lzOUh0d3dGZVBjc0xQRzh2UFV6ckx4anlsbm0wNTFWMjBFMGoycmFpYlloMTJGVDZvTW5Wa1ZacVM4LWJqdEpXQ3BKNjBTYzJVMTlNZm1Qb1BZMnhkRmFzampSMkh5aEZDZjI5cklBZnpwNmg3ZXZJVjFKZw?oc=5",
+      "keywords": [
+        "enfermeiro offshore",
+        "offshore"
+      ]
+    },
+    {
+      "id": "c6359dc1e142",
+      "titulo": "Trabalhar 14 dias e folgar outros 14: as vantagens do trabalho offshore que atraem brasileiros em 2026 - O Petróleo",
+      "fonte": "GOOGLE-JOBS",
+      "data": "Hoje",
+      "urgente": true,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHhzWnNndDhaQXVUTXQ2LW9Hd0JIak9qZmUxOWlhVkdWVXlRWmVEZ1JVVVZMUXJtZ01zMGNKWFBtTWR5VWN2RWZHekFXZDdtbzBHVXFIdlNYTmRnVF9jaU1Vb2xwVlB2WHoyVXFvVVlKWDA2SVUxMFlqaDRLZ2kyelRMbHlwdTdhaU5sSTVFOFNhNjk5aW5MaV9WdlM0Z1EzUFhhamNfSUVFc3NjblNjanFsdkc3LVBuOWpxeDBDUXFXTEROWnc?oc=5",
       "keywords": [
         "offshore"
       ]
     },
     {
-      "id": "05789efe20e8",
-      "titulo": "Moço de Máquinas: salário R$ 2.395 (dez/2026) - Portal Salário",
+      "id": "8dd6cfddd673",
+      "titulo": "15 vagas offshore não citam inglês, mas oito delas pedem experiência - Petrosolgas",
       "fonte": "GOOGLE-JOBS",
       "data": "Hoje",
       "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kV3QyNlk2dG9WU0h5N3RhdHhscUt3bXB2TWJKNk12bXNQbVh1ZVFpZ01QVHFPQ2FUYTNmVm1PRDl3eGhQXzg1QlVoQldLZUhHOWhDQ1FKQmxWdFQ3V2Y0azZTeV9iSF9NeXlLM2JsTEZVX1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fcWZ0T2ktSnNVS1hDeU0wbkIzZlJqb1JYN0RDRkFUVWl0bXpDV2Q5UU4wbnRVbl9sNlJpQXNjbDlFUF9DU25EX0h4TXk3MG1hRnBRUnkzN2VzUkZoUXFVazdxSQ?oc=5",
       "keywords": [
-        "moço de máquinas"
-      ]
-    },
-    {
-      "id": "fbad8c27d33b",
-      "titulo": "Moço de Convés: salário e piso salarial (dez/2026) - Portal Salário",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2V1NYVEdMN1dkMzVVT3hraWs1a1VmWE9tSk1QRklkZ1pqaTVEZDRKSlR2NUVDdXpnTDJHZThVN1l4VmVMR1ltcHNmS1ozNEhEVnY2OUtyU0V2TDBlR2lVMVg5Vm1DZkhmMkFQeGFNQlQ?oc=5",
-      "keywords": [
-        "moço de convés"
-      ]
-    },
-    {
-      "id": "0768bc74e0ac",
-      "titulo": "Moço de Convés (Marítimo e Fluviário) em RJ: salário 2026 - Portal Salário",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc1VLc0Z4RmhjMG9WS0Rfc3djUFhpZF9ta2VwZWlESlUwcUpkNEpLYS04WElJd2VLSUJQeGJveGllendqRzBuaWFPWW5QUWVZRnlBcmNfeEhMTEo5YUZDMVFIdTRwb3dWLXhYQnhuc1BJT0NST3h3MldyLXNQbFJEVXJNemlndDU2YXZxcFFzVUw?oc=5",
-      "keywords": [
-        "moço de convés"
-      ]
-    },
-    {
-      "id": "e07ec3d89fa6",
-      "titulo": "Marinha abre 50 vagas para formação de Moço de Máquinas; veja como participar - Diário do Pará",
-      "fonte": "GOOGLE-JOBS",
-      "data": "Hoje",
-      "urgente": true,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRF96YkpXejRNak9EM2huZFRmdGI5Nll2b0pKUWxkZ3AxMUpaSXZuNHhlX3RJUWNSeTgzbjkxU19DZGl3blZUWmU1alQ4QjNrcV93SWFVUmRTOVVTMjc1MkpUdzJKczVyY2NGV0h0b1NJV1d1aWxRd0lkbHFMaDhwOWsyWE90cVFnZmRrMkdJdWQwc0tIRjVPLWNuZllybTVtMC1WZGJBel9tUVlReFpoS2RXU216c1hhS1Z2SWZaalpaSE1i?oc=5",
-      "keywords": [
-        "moço de máquinas"
+        "offshore"
       ]
     }
   ]
